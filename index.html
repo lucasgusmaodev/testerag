@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Iron Run: A Jornada do Mensageiro</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@700&family=Quicksand:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>IRON RUN</h1>
+            <p id="subtitulo">A Jornada do Mensageiro</p>
+        </header>
+
+        <section id="personagem-status">
+            <div class="avatar-placeholder">
+                <!-- Aqui entraria seu desenho 2D tipo Angry Birds -->
+                <div id="avatar-img">🏃‍♂️</div>
+            </div>
+            <div class="info">
+                <h2>Nível: <span id="nivel-valor">1</span></h2>
+                <p>Classe: Recruta da Muralha</p>
+                <div class="xp-bar"><div id="xp-progresso"></div></div>
+            </div>
+        </section>
+
+        <section id="missoes">
+            <h3>Missão Atual:</h3>
+<div class="missao-card">
+    <h3 id="missao-titulo">A Fuga da Vila Sorriso</h3>
+    
+    <!-- O texto da história fica aqui -->
+    <p id="missao-historia" style="font-style: italic; margin-bottom: 15px; color: #555;">
+        "Os guardas reais estão distraídos..."
+    </p>
+    
+    <p id="missao-objetivo" style="font-weight: bold; color: #8b0000; margin-bottom: 20px;">
+        OBJETIVO: Correr 0.5km em Orla de Icoaraci
+    </p>
+
+    <!-- O BOTÃO PRECISA ESTAR AQUI FORA DO TEXTO DA HISTÓRIA -->
+    <button id="btn-strava" class="btn-medieval">
+        CONECTAR STRAVA
+    </button>
+</div>
+        </section>
+
+        <section id="inventario">
+            <h3>Seu Inventário:</h3>
+            <div class="itens-grid" id="itens-lista">
+                <!-- Os itens ganhos aparecerão aqui -->
+                <div class="item-slot">?</div>
+                <div class="item-slot">?</div>
+                <div class="item-slot">?</div>
+            </div>
+        </section>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
